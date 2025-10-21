@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "LmArena Chat Exporter",
+  "description": "Export chat transcripts from lmarena.ai conversation pages as Markdown files.",
+  "version": "1.0.0",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://lmarena.ai/c/*",
+        "https://www.lmarena.ai/c/*"
+      ],
+      "js": ["contentScript.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
